@@ -1,0 +1,29 @@
+{
+  "name": "OCB3 هوش مصنوعی جست‌وجوگر",
+  "short_name": "OCB3 جستجوگر",
+  "description": "جستجوگر هوش مصنوعی با طراحی ماتریکسی",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#000814",
+  "theme_color": "#001f3f",
+  "orientation": "portrait-primary",
+  "categories": ["utilities", "productivity"],
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "lang": "fa",
+  "dir": "rtl",
+  "developer": {
+    "name": "طاها جاویدان",
+    "url": "https://github.com/taha-javiddan"
+  }
+}
